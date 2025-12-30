@@ -1,0 +1,93 @@
+{
+    "title": "Ship Consultant & Supervisor | Marine Engineering Expert",
+    "logo": "Ship Supervising Engineer",
+    
+    "nav": {
+        "home": "Home",
+        "about": "About Me",
+        "services": "Services",
+        "portfolio": "Portfolio",
+        "contact": "Contact"
+    },
+    
+    "hero": {
+        "title": "Ship Consulting & Technical Supervision",
+        "subtitle": "With eyes that have seen both the deck and the blueprint",
+        "description": "With 16 years of combined experience: 10 years leading technical teams on ocean-going vessel decks and 6 years of specialized supervision on offshore and passenger ship repair and inspection projects. I am the bridge between deep operational knowledge and stringent technical standards.",
+        "btn1": "View Portfolio",
+        "btn2": "Contact for Consultation"
+    },
+    
+    "about": {
+        "title": "About Me",
+        "text1": "With over a decade and a half of focused presence in the marine industry, I offer a unique combination of <strong>marine operations experience</strong> and <strong>technical engineering supervision expertise</strong>.",
+        "text2": "My professional journey began with <strong>10 years of service as Chief Engineer</strong> on ocean-going vessels. During these years, I had direct responsibility for the operation, maintenance, and major repairs of all mechanical and electrical systems onboard.",
+        "text3": "For the past six years, I have focused my expertise as a <strong>Supervising Engineer</strong>, where I have directly supervised the <strong>construction, repair, and technical inspection of offshore and passenger vessels</strong>.",
+        "highlight1": "Dual Perspective",
+        "highlight1_desc": "I see problems both from the deck perspective and the project supervisor's viewpoint.",
+        "highlight2": "Expertise in Sensitive Vessels",
+        "highlight2_desc": "Experience with offshore and passenger vessels with special standards.",
+        "highlight3": "Commitment to Quality & Time",
+        "highlight3_desc": "Precise supervision to prevent costly delays.",
+        "stat1": "Years of Experience",
+        "stat2": "Successful Projects",
+        "stat3": "Client Satisfaction"
+    },
+    
+    "services": {
+        "title": "Specialized Services",
+        "service1": "Major Repairs Supervision",
+        "service1_desc": "Quality, time, and cost control in Dry-Docking process with deep understanding of vessel's actual needs.",
+        "service2": "Technical Inspection & Condition Survey",
+        "service2_desc": "Providing impartial reports for purchase, sale, insurance, and periodic inspections with high accuracy.",
+        "service3": "Specialized Technical Consultation",
+        "service3_desc": "Assistance in purchase/sale, preventive maintenance planning, and solving technical challenges.",
+        "service4": "Offshore & Passenger Vessel Projects",
+        "service4_desc": "Supervision of upgrades and repairs for sensitive vessels with specialized understanding of their systems."
+    },
+    
+    "portfolio": {
+        "title": "Portfolio",
+        "project1": "Supervision of Major Repairs for Vessel \"Negiin\"",
+        "project1_location": "Persia Hormoz Shipyard",
+        "project1_category": "Major Repairs | Offshore Vessel",
+        "project1_desc": "Comprehensive supervision of sandblasting, painting, and technical inspection. Discovery and repair of hidden shaft alignment defect.",
+        "project2": "Technical Inspection of Vessel \"Beryan\"",
+        "project2_location": "Persia Hormoz Shipyard",
+        "project2_category": "Technical Inspection | Purchase Consultation",
+        "project2_desc": "Providing impartial report for ownership transfer with discovery of advanced corrosion in tanks.",
+        "project3": "Safety Upgrade of Vessel \"Hormoz 14\"",
+        "project3_location": "Persia Hormoz Shipyard",
+        "project3_category": "Specialized Project | Passenger Vessel",
+        "project3_desc": "Supervision of new fire alarm system installation and insulation improvement without disrupting voyage schedules.",
+        "details_btn": "Get Details"
+    },
+    
+    "contact": {
+        "title": "Get in Touch",
+        "info_title": "Contact Information",
+        "info_desc": "For consultation, cost estimation, or discussion about your project, contact me through the following channels.",
+        "phone": "Phone",
+        "email": "Email",
+        "hours": "(9 AM to 6 PM)",
+        "note": "Note: To prevent spam, preferably contact first via WhatsApp or phone call.",
+        "form_title": "Send Message",
+        "name": "Full Name *",
+        "email_field": "Email Address *",
+        "phone_field": "Phone Number",
+        "subject": "Subject *",
+        "subject_select": "Please select",
+        "subject1": "Repairs Supervision",
+        "subject2": "Technical Inspection",
+        "subject3": "Purchase/Sale Consultation",
+        "subject4": "Other",
+        "message": "Project Description or Request *",
+        "submit": "Send Message",
+        "success": "Your message has been sent successfully!"
+    },
+    
+    "footer": {
+        "tagline": "Specialized consulting and supervision in the marine industry",
+        "copyright": "All rights reserved."
+    }
+}
